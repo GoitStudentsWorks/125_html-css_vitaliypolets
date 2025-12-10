@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/webcrafters-project-01/",
+    "build": "vite build --base=/125_html-css_vitaliypolets/",
     "preview": "vite preview"
   },
   "devDependencies": {
